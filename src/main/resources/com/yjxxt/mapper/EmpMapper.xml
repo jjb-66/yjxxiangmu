@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.yjxxt.mapper.EmpMapper">
+    <select id="findById" resultType="com.yjxxt.pro260407.pojo.Emp">
+        SELECT empno, ename, job, sal, deptno
+        FROM emp
+        WHERE empno = #{empno}
+    </select>
+    <!-- 2. 查询所有 -->
+    <select id="findAll" resultType="com.yjxxt.pro260407.pojo.Emp">
+        SELECT empno, ename, job, sal, deptno
+        FROM emp
+    </select>
+    <!-- 3. 新增（useGeneratedKeys获取⾃增主键） -->
+    <insert id="insert" parameterType="com.yjxxt.pro260407.pojo.Emp" useGeneratedKeys=
+            "true" keyProperty="empno">
+        INSERT INTO emp (empno, ename, job, sal, deptno)
+        VALUES (#{empno}, #{ename}, #{job}, #{sal}, #{deptno})
+    </insert>
+    <!-- 4. 修改 -->
+    <update id="update" parameterType="com.yjxxt.pro260407.pojo.Emp">
+        UPDATE emp
+        SET ename = #{ename}, job = #{job}, sal = #{sal}, deptno = #{deptno}
+        WHERE empno = #{empno}
+    </update>
+    <!-- 5. 删除 -->
+    <delete id="delete" parameterType="int">
+        DELETE FROM emp WHERE empno = #{empno}
+    </delete>
+    <select id="findByCondition" resultType="com.yjxxt.pro260407.pojo.Emp">
+        SELECT * FROM emp
+        <where>
+            <if test="ename != null and ename != ''">
+                AND ename LIKE CONCAT('%', #{ename}, '%')
+            </if>
+            <if test="job != null and job != ''">
+                AND job = #{job}
+            </if>
+            <if test="minSal != null">
+                AND sal >= #{minSal}
+            </if>
+            <if test="maxSal != null">
+                AND sal &lt;= #{maxSal}
+            </if>
+            <if test="deptno != null">
+                AND deptno = #{deptno}
+            </if>
+        </where>
+        ORDER BY sal DESC
+    </select>
+    <!-- 动态更新（只更新有值的字段） -->
+    <update id="dynamicUpdate" parameterType="com.yjxxt.pro260407.pojo.Emp">
+        UPDATE emp
+        <set>
+            <if test="ename != null">ename = #{ename},</if>
+            <if test="job != null">job = #{job},</if>
+            <if test="sal != null">sal = #{sal},</if>
+            <if test="deptno != null">deptno = #{deptno},</if>
+        </set>
+        WHERE empno = #{empno}
+    </update>
+    <!-- 批量插⼊（foreach） -->
+    <insert id="batchInsert">
+        INSERT INTO emp (empno, ename, job, sal, deptno) VALUES
+        <foreach collection="list" item="emp" separator=",">
+            (#{emp.empno}, #{emp.ename}, #{emp.job}, #{emp.sal}, #{emp.deptno})
+        </foreach>
+    </insert>
+    <select id="findByDeptnos" resultType="com.yjxxt.pro260407.pojo.Emp">
+        SELECT * FROM emp
+        WHERE deptno IN
+        <foreach collection="list" item="deptno" open="(" separator="," close=
+                ")">
+            #{deptno}
+        </foreach>
+    </select>
+    <resultMap id="empWithDeptMap" type="com.yjxxt.pro260407.pojo.Emp">
+        <id property="empno" column="empno"/>
+        <result property="ename" column="ename"/>
+        <result property="job" column="job"/>
+        <result property="sal" column="sal"/>
+        <!-- 关联部⻔对象 -->
+        <association property="dept" javaType="com.yjxxt.pro260407.pojo.Dept">
+            <id property="deptno" column="deptno"/>
+            <result property="dname" column="dname"/>
+            <result property="loc" column="loc"/>
+        </association>
+    </resultMap>
+    <select id="findEmpWithDept" resultMap="empWithDeptMap">
+        SELECT e.*, d.dname, d.loc
+        FROM emp e
+                 LEFT JOIN dept d ON e.deptno = d.deptno
+    </select>
+    <!-- ⼀对多：查询部⻔带员⼯列表 -->
+    <resultMap id="deptWithEmpsMap" type="com.yjxxt.pro260407.pojo.Dept">
+        <id property="deptno" column="deptno"/>
+        <result property="dname" column="dname"/>
+        <result property="loc" column="loc"/>
+        <!-- 关联员⼯集合 -->
+        <collection property="emps" ofType="com.yjxxt.pro260407.pojo.Emp">
+            <id property="empno" column="empno"/>
+            <result property="ename" column="ename"/>
+            <result property="job" column="job"/>
+            <result property="sal" column="sal"/>
+        </collection>
+    </resultMap>
+    <select id="findDeptWithEmps" resultMap="deptWithEmpsMap">
+        SELECT d.*, e.empno, e.ename, e.job, e.sal
+        FROM dept d
+                 LEFT JOIN emp e ON d.deptno = e.deptno
+        WHERE d.deptno = #{deptno}
+    </select>
+</mapper>

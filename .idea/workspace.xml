@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4f5b293e-e1a6-4281-ab0f-c358f559d0d0" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="workspaceImportEnabled" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="3AqNzVj1WBNSQkXRQcmBt3tQiEq" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/ideadaima/flight-info-manage-white-box-master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;模块&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\ideadaima\yjxdm\xuexi\src\main\resources" />
+      <recent name="D:\ideadaima\yjxdm\xuexi" />
+      <recent name="D:\ideadaima\yjxdm\xuexi\src\main\java\com\yjxxt\pro260403" />
+      <recent name="D:\ideadaima\yjxdm\xuexi\src\main\java\com\yjxxt\pro260402" />
+      <recent name="D:\ideadaima\yjxdm\xuexi\target" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.EmpMapperTest">
+    <configuration name="EmpMapperTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="xuexi" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yjxxt.pro260407.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.yjxxt.pro260407" />
+      <option name="MAIN_CLASS_NAME" value="com.yjxxt.pro260407.EmpMapperTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EmpMapperTest.testFindById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="xuexi" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.yjxxt.pro260407.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.yjxxt.pro260407" />
+      <option name="MAIN_CLASS_NAME" value="com.yjxxt.pro260407.EmpMapperTest" />
+      <option name="METHOD_NAME" value="testFindById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.EmpMapperTest.testFindById" />
+        <item itemvalue="JUnit.EmpMapperTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="4f5b293e-e1a6-4281-ab0f-c358f559d0d0" name="更改" comment="" />
+      <created>1773316406124</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1773316406124</updated>
+      <workItem from="1773316407307" duration="1673000" />
+      <workItem from="1773403771879" duration="8000" />
+      <workItem from="1773403820357" duration="128000" />
+      <workItem from="1773403957909" duration="7977000" />
+      <workItem from="1773653208460" duration="4352000" />
+      <workItem from="1773745715319" duration="1896000" />
+      <workItem from="1773832486907" duration="2561000" />
+      <workItem from="1773907123841" duration="3271000" />
+      <workItem from="1774003801998" duration="2844000" />
+      <workItem from="1774260172135" duration="3820000" />
+      <workItem from="1774331646115" duration="2727000" />
+      <workItem from="1774434849748" duration="5586000" />
+      <workItem from="1774441957294" duration="1893000" />
+      <workItem from="1774512200689" duration="5435000" />
+      <workItem from="1774596339957" duration="2416000" />
+      <workItem from="1774869037878" duration="4236000" />
+      <workItem from="1774947221051" duration="1464000" />
+      <workItem from="1775040295406" duration="1993000" />
+      <workItem from="1775042343455" duration="885000" />
+      <workItem from="1775116638449" duration="6528000" />
+      <workItem from="1775192604880" duration="5781000" />
+      <workItem from="1775651914958" duration="3707000" />
+      <workItem from="1775721358887" duration="1000" />
+      <workItem from="1775721386987" duration="747000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/yjxxt/pro260407/EmpMapperTest.java</url>
+          <line>37</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
