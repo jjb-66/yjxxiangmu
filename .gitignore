@@ -1,0 +1,17 @@
+# ============= 1. 忽略 IDE 配置文件 =============
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# ============= 2. 忽略编译后的目标文件 =============
+target/
+*.class
+
+# ============= 3. 忽略日志文件 =============
+*.log
+
+# ============= 4. 忽略敏感配置文件（示例） =============
+# application-dev.properties
+# application-prod.properties
